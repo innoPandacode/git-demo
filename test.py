@@ -28,5 +28,5 @@ class Fruit:
 		return(self.num3-self.num4)
 
 if __name__ == '__main__':
-	result = Fruit("Apple",50)
+	result = Fruit("Apple",30)
 	print(result.subtraction())
