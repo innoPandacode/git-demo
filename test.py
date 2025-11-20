@@ -27,5 +27,6 @@ class Fruit:
 	def subtraction (self):
 		return(self.num3-self.num4)
 
-result = Fruit("Apple",50)
-print(result.subtraction())
+if __name__ == '__main__':
+	result = Fruit("Apple",50)
+	print(result.subtraction())
